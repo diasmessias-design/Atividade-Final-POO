@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "nome": "Carlos Silva",
+        "email": "carlos.entregador@email.com",
+        "fone": "84900000011",
+        "senha": "b71ee93491b1addf735de3a3753eb845:37787000dd0a67feb9a9ae63232f5e8f3c0886f6cbce3b0c67f2b7afd5cf0632"
+    },
+    {
+        "id": 2,
+        "nome": "Lucas Pereira",
+        "email": "lucas.entregador@email.com",
+        "fone": "84900000012",
+        "senha": "0a5333b506f60ea7383e022a36811e96:fab5fe6adc17722f93c7e9ef65919326347aaa21d04d3ec94ce2764aec793c82"
+    },
+    {
+        "id": 3,
+        "nome": "Rafael Souza",
+        "email": "rafael.entregador@email.com",
+        "fone": "84900000013",
+        "senha": "fb2dbc001a2219997702709ef24e1c0c:e4372048ded0bb998b751d4e2ed4a82f68797fb26e8933dab3570e9bc96895a9"
+    }
+]

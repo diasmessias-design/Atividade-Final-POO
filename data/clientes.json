@@ -1,0 +1,44 @@
+[
+    {
+        "id": 4,
+        "nome": "Administrador",
+        "email": "admin",
+        "fone": "000000000",
+        "senha": "fe22d6795b893fe890b377b1eb812030:89451e57ea20c7fdaa5b3a65da7e48cdde0cf98badc953176404bf9f64fc40ee"
+    },
+    {
+        "id": 6,
+        "nome": "João Santos",
+        "email": "joao@email.com",
+        "fone": "84900000002",
+        "senha": "76bb1866d8391174938ecaa18b8925a8:8d3bfa6bf197efabf1a34c25d7ef47a8f3efd88fad20641de998c13c9de8285b"
+    },
+    {
+        "id": 7,
+        "nome": "Maria Oliveira",
+        "email": "maria@email.com",
+        "fone": "84900000001",
+        "senha": "94abf0dc975f2c3e677ca09cf31fd084:0292f552a376c876290b12b5cf008930a8cf97a8e0adac104663db5734d317d6"
+    },
+    {
+        "id": 8,
+        "nome": "Ana Costa",
+        "email": "ana@email.com",
+        "fone": "84900000003",
+        "senha": "be48c3a8753d3cc0be8adca0276690a4:51b970c9f1f0ddce8e787be5a7cae0d6dcf9fd517dce181c4dfe1775ee2d78da"
+    },
+    {
+        "id": 9,
+        "nome": "Pedro Almeida",
+        "email": "pedro@email.com",
+        "fone": "84900000004",
+        "senha": "0d2cc4bb43ad72c21eb088b8fc368fa8:7c144d19a5be8cb783c12bd28c3ec6bec8ce33a04244cd61d19764cdc3d72d02"
+    },
+    {
+        "id": 10,
+        "nome": "Juliana Ferreira",
+        "email": "juliana@email.com",
+        "fone": "84900000005",
+        "senha": "589f5ce689512bc86cfd10b97e13e68f:0e0c974a0bd6f44e384157ddf51cbc6627640d740cb415b53662c0af5bb78496"
+    }
+]

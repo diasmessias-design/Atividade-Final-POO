@@ -1,0 +1,74 @@
+[
+    {
+        "id": 11,
+        "descricao": "Teclado mecânico RGB",
+        "preco": 249.9,
+        "estoque": 18,
+        "idCategoria": 3,
+        "imagem": "assets/produtos/770312c8870d4bbe91e4f577a8f2c6e3.png"
+    },
+    {
+        "id": 12,
+        "descricao": "Mouse sem fio",
+        "preco": 89.9,
+        "estoque": 28,
+        "idCategoria": 3,
+        "imagem": "assets/produtos/fe10830489e54b8e843620df5b65b39f.png"
+    },
+    {
+        "id": 13,
+        "descricao": "Smartphone",
+        "preco": 1899.9,
+        "estoque": 13,
+        "idCategoria": 10,
+        "imagem": "assets/produtos/b535ae89ece6497fa04bea70d61a0bf2.png"
+    },
+    {
+        "id": 14,
+        "descricao": "Fone Bluetooth",
+        "preco": 199.9,
+        "estoque": 23,
+        "idCategoria": 10,
+        "imagem": "assets/produtos/bbdcf1d45ff4485eba3890baaf74e2fc.png"
+    },
+    {
+        "id": 15,
+        "descricao": "Caixa de som Bluetooth",
+        "preco": 159.9,
+        "estoque": 7,
+        "idCategoria": 10,
+        "imagem": "assets/produtos/55de3427484c4e24916c6be25ad09dda.png"
+    },
+    {
+        "id": 16,
+        "descricao": "Mochila para notebook",
+        "preco": 129.9,
+        "estoque": 10,
+        "idCategoria": 11,
+        "imagem": "assets/produtos/fdb1d2ac96d047b6a09f3acb052cadc7.png"
+    },
+    {
+        "id": 17,
+        "descricao": "Carregador portátil",
+        "preco": 119.9,
+        "estoque": 0,
+        "idCategoria": 11,
+        "imagem": "assets/produtos/9fc7300bca9e4113b7dcc35bc716e7d2.png"
+    },
+    {
+        "id": 18,
+        "descricao": "Notebook",
+        "preco": 3499.9,
+        "estoque": 9,
+        "idCategoria": 3,
+        "imagem": "assets/produtos/6f123fa9246a451cacd7a543d3c7b96f.png"
+    },
+    {
+        "id": 19,
+        "descricao": "Monitor LED 24 polegadas",
+        "preco": 899.9,
+        "estoque": 11,
+        "idCategoria": 3,
+        "imagem": "assets/produtos/c8ed64ff67bc41fa8a4c2ea38703bcce.png"
+    }
+]

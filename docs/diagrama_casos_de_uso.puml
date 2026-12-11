@@ -1,0 +1,106 @@
+
+@startuml
+
+title Sistema de Comércio Eletrônico\nDiagrama de Casos de Uso
+
+left to right direction
+
+skinparam shadowing false
+skinparam packageStyle rectangle
+skinparam actorStyle stickman
+skinparam defaultFontName Arial
+
+skinparam usecase {
+    BackgroundColor White
+    BorderColor #334155
+    FontColor #1E293B
+}
+
+actor "Visitante" as Visitante
+actor "Cliente" as Cliente
+actor "Administrador" as Admin
+actor "Entregador" as Entregador
+
+rectangle "Sistema de Comércio Eletrônico" {
+
+    ' Acesso ao sistema
+
+    usecase "Entrar no sistema" as UC01
+    usecase "Abrir conta" as UC02
+    usecase "Sair do sistema" as UC03
+
+    ' Perfil
+
+    usecase "Visualizar perfil" as UC04
+    usecase "Alterar perfil" as UC05
+
+    ' Compras
+
+    usecase "Listar produtos" as UC06
+    usecase "Inserir no carrinho" as UC07
+    usecase "Visualizar o carrinho" as UC08
+    usecase "Esvaziar carrinho" as UC09
+    usecase "Comprar carrinho" as UC10
+    usecase "Listar minhas compras" as UC11
+
+    ' Administração
+
+    usecase "Manter o cadastro\nde clientes" as UC12
+    usecase "Manter o cadastro\nde categorias" as UC13
+    usecase "Manter o cadastro\nde produtos" as UC14
+    usecase "Manter o cadastro\nde entregadores" as UC15
+    usecase "Reajustar preços" as UC16
+    usecase "Listar as vendas" as UC17
+    usecase "Distribuir entrega" as UC18
+    usecase "Visualizar dashboard\nde vendas" as UC19
+
+    ' Entregas
+
+    usecase "Visualizar minhas\nentregas" as UC20
+    usecase "Confirmar entrega" as UC21
+}
+
+' Visitante
+
+Visitante -- UC01
+Visitante -- UC02
+
+' Cliente
+
+Cliente -- UC03
+Cliente -- UC04
+Cliente -- UC05
+Cliente -- UC06
+Cliente -- UC07
+Cliente -- UC08
+Cliente -- UC09
+Cliente -- UC10
+Cliente -- UC11
+
+' Administrador
+
+Admin -- UC03
+Admin -- UC12
+Admin -- UC13
+Admin -- UC14
+Admin -- UC15
+Admin -- UC16
+Admin -- UC17
+Admin -- UC18
+Admin -- UC19
+
+' Entregador
+
+Entregador -- UC03
+Entregador -- UC04
+Entregador -- UC05
+Entregador -- UC20
+Entregador -- UC21
+
+' Relacionamentos de extensão
+
+UC05 ..> UC04 : <<extend>>
+UC09 ..> UC08 : <<extend>>
+UC21 ..> UC20 : <<extend>>
+
+@enduml

@@ -1,0 +1,85 @@
+
+@startuml
+
+title Sistema de Comércio Eletrônico\nDiagrama de Classes de Domínio
+
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+skinparam defaultFontName Arial
+skinparam linetype ortho
+
+skinparam class {
+    BackgroundColor White
+    BorderColor #334155
+    FontColor #1E293B
+    ArrowColor #334155
+}
+
+hide circle
+hide empty methods
+
+class Cliente {
+    - id : int
+    - nome : str
+    - email : str
+    - fone : str
+    - senha : str
+}
+
+class Entregador {
+    - id : int
+    - nome : str
+    - email : str
+    - fone : str
+    - senha : str
+}
+
+class Categoria {
+    - id : int
+    - descricao : str
+}
+
+class Produto {
+    - id : int
+    - descricao : str
+    - preco : float
+    - estoque : int
+    - idCategoria : int
+    - imagem : str
+}
+
+class Venda {
+    {static} + PEDIDO_REALIZADO : str
+    {static} + PEDIDO_ENVIADO : str
+    {static} + PEDIDO_ENTREGUE : str
+    --
+    - id : int
+    - idCliente : int
+    - data : str
+    - itens : List<VendaItem>
+    - idEntregador : int | None
+    - situacao : str
+    + /total : float
+}
+
+class VendaItem {
+    - idProduto : int
+    - descricao : str
+    - quantidade : int
+    - preco : float
+    + /subtotal : float
+}
+
+' Relacionamentos
+
+Cliente "1" -- "0..*" Venda : realiza
+
+Entregador "0..1" -- "0..*" Venda : entrega
+
+Venda "1" *-- "1..*" VendaItem : contém
+
+VendaItem "0..*" -- "0..1" Produto : referencia
+
+Produto "0..*" -- "1" Categoria : pertence
+
+@enduml

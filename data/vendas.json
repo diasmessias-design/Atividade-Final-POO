@@ -1,0 +1,183 @@
+[
+    {
+        "id": 1,
+        "idCliente": 7,
+        "data": "06/12/2026 09:15:00",
+        "idEntregador": 1,
+        "situacao": "Pedido entregue",
+        "total": 3589.8,
+        "itens": [
+            {
+                "idProduto": 18,
+                "descricao": "Notebook",
+                "quantidade": 1,
+                "preco": 3499.9,
+                "subtotal": 3499.9
+            },
+            {
+                "idProduto": 12,
+                "descricao": "Mouse sem fio",
+                "quantidade": 1,
+                "preco": 89.9,
+                "subtotal": 89.9
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "idCliente": 6,
+        "data": "07/12/2026 10:30:00",
+        "idEntregador": 2,
+        "situacao": "Pedido entregue",
+        "total": 1899.9,
+        "itens": [
+            {
+                "idProduto": 13,
+                "descricao": "Smartphone",
+                "quantidade": 1,
+                "preco": 1899.9,
+                "subtotal": 1899.9
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "idCliente": 8,
+        "data": "07/12/2026 14:20:00",
+        "idEntregador": 3,
+        "situacao": "Pedido entregue",
+        "total": 339.8,
+        "itens": [
+            {
+                "idProduto": 11,
+                "descricao": "Teclado mecânico RGB",
+                "quantidade": 1,
+                "preco": 249.9,
+                "subtotal": 249.9
+            },
+            {
+                "idProduto": 12,
+                "descricao": "Mouse sem fio",
+                "quantidade": 1,
+                "preco": 89.9,
+                "subtotal": 89.9
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "idCliente": 9,
+        "data": "08/12/2026 11:45:00",
+        "idEntregador": 1,
+        "situacao": "Pedido entregue",
+        "total": 199.9,
+        "itens": [
+            {
+                "idProduto": 14,
+                "descricao": "Fone Bluetooth",
+                "quantidade": 1,
+                "preco": 199.9,
+                "subtotal": 199.9
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "idCliente": 10,
+        "data": "08/12/2026 15:10:00",
+        "idEntregador": 1,
+        "situacao": "Pedido enviado",
+        "total": 129.9,
+        "itens": [
+            {
+                "idProduto": 16,
+                "descricao": "Mochila para notebook",
+                "quantidade": 1,
+                "preco": 129.9,
+                "subtotal": 129.9
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "idCliente": 7,
+        "data": "09/12/2026 09:50:00",
+        "idEntregador": 2,
+        "situacao": "Pedido enviado",
+        "total": 159.9,
+        "itens": [
+            {
+                "idProduto": 15,
+                "descricao": "Caixa de som Bluetooth",
+                "quantidade": 1,
+                "preco": 159.9,
+                "subtotal": 159.9
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "idCliente": 6,
+        "data": "09/12/2026 16:25:00",
+        "idEntregador": 3,
+        "situacao": "Pedido enviado",
+        "total": 379.8,
+        "itens": [
+            {
+                "idProduto": 11,
+                "descricao": "Teclado mecânico RGB",
+                "quantidade": 1,
+                "preco": 249.9,
+                "subtotal": 249.9
+            },
+            {
+                "idProduto": 16,
+                "descricao": "Mochila para notebook",
+                "quantidade": 1,
+                "preco": 129.9,
+                "subtotal": 129.9
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "idCliente": 8,
+        "data": "10/12/2026 10:05:00",
+        "idEntregador": null,
+        "situacao": "Pedido realizado",
+        "total": 2099.8,
+        "itens": [
+            {
+                "idProduto": 13,
+                "descricao": "Smartphone",
+                "quantidade": 1,
+                "preco": 1899.9,
+                "subtotal": 1899.9
+            },
+            {
+                "idProduto": 14,
+                "descricao": "Fone Bluetooth",
+                "quantidade": 1,
+                "preco": 199.9,
+                "subtotal": 199.9
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "idCliente": 9,
+        "data": "10/12/2026 14:35:00",
+        "idEntregador": null,
+        "situacao": "Pedido realizado",
+        "total": 899.9,
+        "itens": [
+            {
+                "idProduto": 19,
+                "descricao": "Monitor LED 24 polegadas",
+                "quantidade": 1,
+                "preco": 899.9,
+                "subtotal": 899.9
+            }
+        ]
+    }
+]
